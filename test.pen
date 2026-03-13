@@ -1,0 +1,1278 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "H9TK3",
+      "x": 0,
+      "y": 0,
+      "name": "Dashboard",
+      "clip": true,
+      "width": 1920,
+      "height": 1080,
+      "fill": "$--background",
+      "children": [
+        {
+          "type": "frame",
+          "id": "MiWRb",
+          "name": "Sidebar",
+          "width": 280,
+          "height": "fill_container",
+          "fill": "$--primary",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 24,
+          "children": [
+            {
+              "type": "frame",
+              "id": "Bn6Iu",
+              "name": "logoFrame",
+              "width": "fill_container",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "qz9WJ",
+                  "name": "logoIcon",
+                  "width": 40,
+                  "height": 40,
+                  "iconFontName": "eco",
+                  "iconFontFamily": "Material Symbols Rounded",
+                  "fill": "#FFFFFF"
+                },
+                {
+                  "type": "text",
+                  "id": "R3wul",
+                  "name": "logoText",
+                  "fill": "#FFFFFF",
+                  "content": "Nông Sản VN",
+                  "fontFamily": "$--font-primary",
+                  "fontSize": 24,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "7p06R",
+              "name": "menuSection",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "padding": [
+                24,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Liv4Q",
+                  "name": "menuItem1",
+                  "width": "fill_container",
+                  "height": 48,
+                  "fill": "#4A7C2A",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "D3FAa",
+                      "name": "menuIcon1",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "dashboard",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BYT4m",
+                      "name": "menuText1",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Dashboard",
+                      "fontFamily": "$--font-secondary",
+                      "fontSize": 16,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "reaWe",
+                  "name": "menuItem2",
+                  "width": "fill_container",
+                  "height": 48,
+                  "gap": 12,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "HwMoN",
+                      "name": "menuIcon2",
+                      "opacity": 0.8,
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "inventory_2",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jXESo",
+                      "name": "menuText2",
+                      "opacity": 0.8,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Sản Phẩm",
+                      "fontFamily": "$--font-secondary",
+                      "fontSize": 16
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "iZhDb",
+                  "name": "menuItem3",
+                  "width": "fill_container",
+                  "height": 48,
+                  "gap": 12,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "GzX9J",
+                      "name": "menuIcon3",
+                      "opacity": 0.8,
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "shopping_cart",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kEO7q",
+                      "name": "menuText3",
+                      "opacity": 0.8,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Đơn Hàng",
+                      "fontFamily": "$--font-secondary",
+                      "fontSize": 16
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rQ9Km",
+                  "name": "menuItem4",
+                  "width": "fill_container",
+                  "height": 48,
+                  "gap": 12,
+                  "padding": [
+                    12,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "JQP5I",
+                      "name": "menuIcon4",
+                      "opacity": 0.8,
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "people",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "2yK1S",
+                      "name": "menuText4",
+                      "opacity": 0.8,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Khách Hàng",
+                      "fontFamily": "$--font-secondary",
+                      "fontSize": 16
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "sEHq2",
+          "name": "Main Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": 32,
+          "children": [
+            {
+              "type": "frame",
+              "id": "WudXI",
+              "name": "header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TgEnh",
+                  "name": "headerTitle",
+                  "fill": "$--text-primary",
+                  "content": "Dashboard",
+                  "fontFamily": "Inter",
+                  "fontSize": 32,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "uhFur",
+                  "name": "headerActions",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "YEC2K",
+                      "name": "searchBox",
+                      "width": 300,
+                      "height": 40,
+                      "fill": "$--card",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "wC4dK",
+                          "name": "searchIcon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "search",
+                          "iconFontFamily": "Material Symbols Rounded",
+                          "fill": "$--text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "AC35q",
+                          "name": "searchText",
+                          "opacity": 0.6,
+                          "fill": "$--text-secondary",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Tìm kiếm...",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "dyVgc",
+                      "name": "notifIcon",
+                      "width": 24,
+                      "height": 24,
+                      "iconFontName": "notifications",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "$--text-primary"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "alP52",
+                      "name": "userAvatar",
+                      "width": 40,
+                      "height": 40,
+                      "fill": "$--primary",
+                      "cornerRadius": 20
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "llTUY",
+              "name": "statsGrid",
+              "width": "fill_container",
+              "height": "fit_content(140)",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "LuYUP",
+                  "name": "statCard1",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--card",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "dn451",
+                      "name": "statIcon1",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "attach_money",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "$--success"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NtjAu",
+                      "name": "statValue1",
+                      "fill": "$--text-primary",
+                      "content": "2.5 tỷ VNĐ",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "khoX4",
+                      "name": "statLabel1",
+                      "fill": "$--text-secondary",
+                      "content": "Tổng Doanh Thu",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gZDUa",
+                  "name": "statCard2",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--card",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "WLfQ0",
+                      "name": "statIcon2",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "shopping_bag",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "$--secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TAILW",
+                      "name": "statValue2",
+                      "fill": "$--text-primary",
+                      "content": "1,234",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q8JrD",
+                      "name": "statLabel2",
+                      "fill": "$--text-secondary",
+                      "content": "Đơn Hàng",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yLBs4",
+                  "name": "statCard3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--card",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "hHhgH",
+                      "name": "statIcon3",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "inventory_2",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "$--accent"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ts5G8",
+                      "name": "statValue3",
+                      "fill": "$--text-primary",
+                      "content": "456",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "E1jch",
+                      "name": "statLabel3",
+                      "fill": "$--text-secondary",
+                      "content": "Sản Phẩm",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8LpKQ",
+                  "name": "statCard4",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$--card",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "$--border"
+                  },
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "iqK5u",
+                      "name": "statIcon4",
+                      "width": 32,
+                      "height": 32,
+                      "iconFontName": "person",
+                      "iconFontFamily": "Material Symbols Rounded",
+                      "fill": "$--primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "D4N6q",
+                      "name": "statValue4",
+                      "fill": "$--text-primary",
+                      "content": "8,901",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "o9kdj",
+                      "name": "statLabel4",
+                      "fill": "$--text-secondary",
+                      "content": "Khách Hàng",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "74PeS",
+              "name": "contentGrid",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qwBmN",
+                  "name": "leftColumn",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "K3al9",
+                      "name": "productsCard",
+                      "width": "fill_container",
+                      "fill": "$--card",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ohhDh",
+                          "name": "productsHeader",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "m3lPK",
+                              "name": "productsTitle",
+                              "fill": "$--text-primary",
+                              "content": "Sản Phẩm Nổi Bật",
+                              "fontFamily": "Inter",
+                              "fontSize": 20,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Bcinu",
+                              "name": "viewAllBtn",
+                              "fill": "$--primary",
+                              "content": "Xem tất cả →",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y1y5e",
+                          "name": "productsList",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "kkTh2",
+                              "name": "product1",
+                              "width": "fill_container",
+                              "fill": "#F8F9F6",
+                              "cornerRadius": 12,
+                              "gap": 16,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "NePYR",
+                                  "name": "product1Image",
+                                  "width": 80,
+                                  "height": 80,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "./images/generated-1773373505351.png",
+                                    "mode": "fill"
+                                  },
+                                  "cornerRadius": 8
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "S1VZA",
+                                  "name": "product1Info",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "gS5qZ",
+                                      "name": "product1Name",
+                                      "fill": "$--text-primary",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "Thanh Long Ruột Đỏ",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "sB5WB",
+                                      "name": "product1Price",
+                                      "fill": "$--accent",
+                                      "content": "45,000 VNĐ/kg",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "500"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "TbwYQ",
+                                      "name": "product1Stock",
+                                      "fill": "$--text-secondary",
+                                      "content": "Còn lại: 120kg",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "3zVvL",
+                              "name": "product2",
+                              "width": "fill_container",
+                              "fill": "#F8F9F6",
+                              "cornerRadius": 12,
+                              "gap": 16,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "rSVE0",
+                                  "name": "product2Image",
+                                  "width": 80,
+                                  "height": 80,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "./images/generated-1773373520526.png",
+                                    "mode": "fill"
+                                  },
+                                  "cornerRadius": 8
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "VtWdP",
+                                  "name": "product2Info",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "1dovL",
+                                      "name": "product2Name",
+                                      "fill": "$--text-primary",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "Xoài Cát Hòa Lộc",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "9Ao7B",
+                                      "name": "product2Price",
+                                      "fill": "$--accent",
+                                      "content": "35,000 VNĐ/kg",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "500"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "7OASR",
+                                      "name": "product2Stock",
+                                      "fill": "$--text-secondary",
+                                      "content": "Còn lại: 85kg",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "392pf",
+                              "name": "product3",
+                              "width": "fill_container",
+                              "fill": "#F8F9F6",
+                              "cornerRadius": 12,
+                              "gap": 16,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "bCTdE",
+                                  "name": "product3Image",
+                                  "width": 80,
+                                  "height": 80,
+                                  "fill": {
+                                    "type": "image",
+                                    "enabled": true,
+                                    "url": "./images/generated-1773373533796.png",
+                                    "mode": "fill"
+                                  },
+                                  "cornerRadius": 8
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "drKE3",
+                                  "name": "product3Info",
+                                  "width": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 4,
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "Brzhq",
+                                      "name": "product3Name",
+                                      "fill": "$--text-primary",
+                                      "textGrowth": "fixed-width",
+                                      "width": "fill_container",
+                                      "content": "Gạo ST25",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 16,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "CPNnE",
+                                      "name": "product3Price",
+                                      "fill": "$--accent",
+                                      "content": "28,000 VNĐ/kg",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "500"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "zykbV",
+                                      "name": "product3Stock",
+                                      "fill": "$--text-secondary",
+                                      "content": "Còn lại: 200kg",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Kyv9V",
+                      "name": "chartCard",
+                      "width": "fill_container",
+                      "fill": "$--card",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OpJgk",
+                          "name": "chartTitle",
+                          "fill": "$--text-primary",
+                          "content": "Doanh Thu Theo Tháng",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Y4QLv",
+                          "name": "chartArea",
+                          "width": "fill_container",
+                          "height": 250,
+                          "fill": "#F8F9F6",
+                          "cornerRadius": 12,
+                          "layout": "vertical",
+                          "gap": 8,
+                          "padding": 16,
+                          "justifyContent": "space_between",
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "jFWRp",
+                              "name": "bar1",
+                              "fill": "$--primary",
+                              "width": "fill_container",
+                              "height": 180
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "VnlHt",
+                              "name": "bar2",
+                              "fill": "$--primary",
+                              "width": "fill_container",
+                              "height": 150
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "KLk06",
+                              "name": "bar3",
+                              "fill": "$--primary",
+                              "width": "fill_container",
+                              "height": 200
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "bdq4j",
+                              "name": "bar4",
+                              "fill": "$--primary",
+                              "width": "fill_container",
+                              "height": 120
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "lcG0R",
+                              "name": "bar5",
+                              "fill": "$--primary",
+                              "width": "fill_container",
+                              "height": 160
+                            },
+                            {
+                              "type": "rectangle",
+                              "cornerRadius": 4,
+                              "id": "N5jio",
+                              "name": "bar6",
+                              "fill": "$--primary",
+                              "width": "fill_container",
+                              "height": 190
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GRebn",
+                          "name": "chartLabels",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "6HNzJ",
+                              "name": "label1",
+                              "fill": "$--text-secondary",
+                              "content": "T1",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Bfzge",
+                              "name": "label2",
+                              "fill": "$--text-secondary",
+                              "content": "T2",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "Pb4L7",
+                              "name": "label3",
+                              "fill": "$--text-secondary",
+                              "content": "T3",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "U59Kp",
+                              "name": "label4",
+                              "fill": "$--text-secondary",
+                              "content": "T4",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "oSyEv",
+                              "name": "label5",
+                              "fill": "$--text-secondary",
+                              "content": "T5",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XHpU3",
+                              "name": "label6",
+                              "fill": "$--text-secondary",
+                              "content": "T6",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VnBO8",
+                  "name": "rightColumn",
+                  "width": 400,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "MymsK",
+                      "name": "ordersCard",
+                      "width": "fill_container",
+                      "fill": "$--card",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "$--border"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 24,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FWQbw",
+                          "name": "ordersTitle",
+                          "fill": "$--text-primary",
+                          "content": "Đơn Hàng Gần Đây",
+                          "fontFamily": "Inter",
+                          "fontSize": 20,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XPNBB",
+                          "name": "ordersList",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 12,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "cgjgj",
+                              "name": "order1",
+                              "width": "fill_container",
+                              "fill": "#F8F9F6",
+                              "cornerRadius": 12,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "LUhZL",
+                                  "name": "order1Header",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "KopNv",
+                                      "name": "order1Id",
+                                      "fill": "$--text-primary",
+                                      "content": "#DH001234",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "u1HpV",
+                                      "name": "order1Status",
+                                      "fill": "$--success",
+                                      "content": "Đã giao",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "500"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "HlanV",
+                                  "name": "order1Info",
+                                  "fill": "$--text-secondary",
+                                  "content": "Nguyễn Văn A • 2.5kg Thanh Long",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "SakbO",
+                                  "name": "order1Price",
+                                  "fill": "$--text-primary",
+                                  "content": "112,500 VNĐ",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "G8QJQ",
+                              "name": "order2",
+                              "width": "fill_container",
+                              "fill": "#F8F9F6",
+                              "cornerRadius": 12,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "0NVbH",
+                                  "name": "order2Header",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "enITS",
+                                      "name": "order2Id",
+                                      "fill": "$--text-primary",
+                                      "content": "#DH001233",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "a6pb9",
+                                      "name": "order2Status",
+                                      "fill": "$--warning",
+                                      "content": "Đang giao",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "500"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Wi5EO",
+                                  "name": "order2Info",
+                                  "fill": "$--text-secondary",
+                                  "content": "Trần Thị B • 5kg Xoài",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "oiyLj",
+                                  "name": "order2Price",
+                                  "fill": "$--text-primary",
+                                  "content": "175,000 VNĐ",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "9zk1y",
+                              "name": "order3",
+                              "width": "fill_container",
+                              "fill": "#F8F9F6",
+                              "cornerRadius": 12,
+                              "layout": "vertical",
+                              "gap": 8,
+                              "padding": 16,
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "NsvpS",
+                                  "name": "order3Header",
+                                  "width": "fill_container",
+                                  "justifyContent": "space_between",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "1jh1t",
+                                      "name": "order3Id",
+                                      "fill": "$--text-primary",
+                                      "content": "#DH001232",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "olWbt",
+                                      "name": "order3Status",
+                                      "fill": "$--success",
+                                      "content": "Đã giao",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "500"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "tQzyz",
+                                  "name": "order3Info",
+                                  "fill": "$--text-secondary",
+                                  "content": "Lê Văn C • 10kg Gạo",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "AFk3f",
+                                  "name": "order3Price",
+                                  "fill": "$--text-primary",
+                                  "content": "280,000 VNĐ",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "600"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "--accent": {
+      "type": "color",
+      "value": "#FF6B35"
+    },
+    "--background": {
+      "type": "color",
+      "value": "#F8F9F6"
+    },
+    "--border": {
+      "type": "color",
+      "value": "#E5E5E5"
+    },
+    "--card": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "--font-primary": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "--font-secondary": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "--primary": {
+      "type": "color",
+      "value": "#2D5016"
+    },
+    "--primary-light": {
+      "type": "color",
+      "value": "#4A7C2A"
+    },
+    "--secondary": {
+      "type": "color",
+      "value": "#FFA500"
+    },
+    "--success": {
+      "type": "color",
+      "value": "#22C55E"
+    },
+    "--text-primary": {
+      "type": "color",
+      "value": "#1A1A1A"
+    },
+    "--text-secondary": {
+      "type": "color",
+      "value": "#666666"
+    },
+    "--warning": {
+      "type": "color",
+      "value": "#F59E0B"
+    }
+  }
+}

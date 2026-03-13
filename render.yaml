@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: nong-san-dashboard
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: singapore
+    buildCommand: docker build -t nong-san-dashboard .
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+    healthCheckPath: /
